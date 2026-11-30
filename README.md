@@ -23,6 +23,10 @@ UART frames, credit flow control and eight compute lanes run on the iCEBreaker.
 | 256-pair dot/reduction device cycles, eight lanes | 35 at 30 MHz |
 | Invalid-command rejection and epoch recovery | 3/3 passed |
 
+A repeat on November 30, 2026 with a byte-identical rebuilt bitstream validated 11,000 more jobs,
+reaching 2,611 jobs/s at depth 16 and 999 jobs/s at depth 1, with recovery again 3/3
+([November 30 evidence](runtime/v2/evidence/hardware-2026-11-30/README.md)).
+
 [Raw hardware evidence](runtime/v2/evidence/hardware-2026-10-29/README.md) ·
 [Timing and throughput analysis](runtime/v2/RESULTS.md) ·
 [Validation](runtime/v2/VALIDATION.md)

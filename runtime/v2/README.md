@@ -5,7 +5,8 @@ candidate. The board was subsequently programmed and verified on October 29, 202
 [evidence and restore instructions](evidence/hardware-2026-10-29/README.md).
 The existing IB11 runtime, core, DVI binary and prior uncommitted files are kept.
 A 10,000-job hardware run validated every result at 702.27 jobs/s; long-duration
-USB reliability remains unqualified.
+USB reliability remains unqualified. A November 30, 2026 repeat with a byte-identical rebuild
+validated 11,000 more jobs at 2,611 jobs/s (depth 16); see `evidence/hardware-2026-11-30/`.
 
 ## Build and reproduce
 
