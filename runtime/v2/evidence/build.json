@@ -1,0 +1,494 @@
+{
+  "provenance": "RTL simulation and nextpnr timing estimates; no hardware measurements",
+  "uart_baud": 1000000,
+  "yosys": "Yosys 0.55 (git sha1 60f126cd00c94892782470192d6c9f7abebe7c05, clang++ 17.0.0 -fPIC -O3)",
+  "source_sha256": {
+    "runtime/v2/rtl/vector.v": "038efe32bec721b2e5f3b0198d46e658ace6818f71e8d32c47e77f126fd82ff0",
+    "runtime/v2/rtl/queue.v": "48991b09776e21424ad2150f1f95d4ade510a3331bc56ef685ceb691543bb2d3",
+    "runtime/v2/rtl/link.v": "c3025f353824aab100bdc2b43cead68b08c783d2846509390b6c2690008e9539",
+    "runtime/v2/rtl/top.v": "a3f180ff94ff2d705649acdc6b8a1ec393589479145d4dfd9d794b0185f85f82",
+    "runtime/rtl/ram_fifo.v": "9b1efe8cb405286f1445bf944f971b09b740924130c2b48df984c66aed5b9197",
+    "backends/icebreaker/rtl/uart.v": "05e8dea300356e2aae47c70f8606d2e47b4e4cfab20d7ac585f7fdd475a1dc13",
+    "runtime/v2/icebreaker.pcf": "f8c57e0ce12d9bffa39f2bd086f350ce106fb27a876148262839e1d8e830de4f"
+  },
+  "variants": [
+    {
+      "clock_mhz": 24,
+      "lanes": 1,
+      "kernel_cycles": 259,
+      "cells": {
+        "SB_LUT4": 1617,
+        "SB_DFF": 307,
+        "$scopeinfo": 6,
+        "SB_DFFSR": 20,
+        "SB_CARRY": 252,
+        "SB_DFFESR": 1047,
+        "SB_DFFESS": 23,
+        "SB_DFFE": 229,
+        "SB_RAM40_4K": 16,
+        "SB_MAC16": 1,
+        "SB_DFFSS": 18,
+        "SB_PLL40_PAD": 1,
+        "SB_DFFR": 3
+      },
+      "route_passed": true,
+      "fmax": {
+        "clock": {
+          "achieved": 30.14772605895996,
+          "constraint": 24
+        }
+      },
+      "utilization": {
+        "ICESTORM_DSP": {
+          "available": 8,
+          "used": 1
+        },
+        "ICESTORM_HFOSC": {
+          "available": 1,
+          "used": 0
+        },
+        "ICESTORM_LC": {
+          "available": 5280,
+          "used": 2450
+        },
+        "ICESTORM_LFOSC": {
+          "available": 1,
+          "used": 0
+        },
+        "ICESTORM_PLL": {
+          "available": 1,
+          "used": 1
+        },
+        "ICESTORM_RAM": {
+          "available": 30,
+          "used": 16
+        },
+        "ICESTORM_SPRAM": {
+          "available": 4,
+          "used": 0
+        },
+        "IO_I3C": {
+          "available": 2,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 8
+        },
+        "SB_I2C": {
+          "available": 2,
+          "used": 0
+        },
+        "SB_IO": {
+          "available": 39,
+          "used": 6
+        },
+        "SB_LEDDA_IP": {
+          "available": 1,
+          "used": 0
+        },
+        "SB_RGBA_DRV": {
+          "available": 1,
+          "used": 0
+        },
+        "SB_SPI": {
+          "available": 2,
+          "used": 0
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      },
+      "bitstream_sha256": "aa67f8c8589db589d0ec14a58086da22bbfcfdcc8b711eaeec3fc0a63b54c9fa"
+    },
+    {
+      "clock_mhz": 24,
+      "lanes": 2,
+      "kernel_cycles": 131,
+      "cells": {
+        "SB_LUT4": 1754,
+        "SB_DFF": 324,
+        "$scopeinfo": 6,
+        "SB_DFFSR": 20,
+        "SB_CARRY": 314,
+        "SB_DFFESR": 1079,
+        "SB_DFFESS": 23,
+        "SB_DFFE": 229,
+        "SB_RAM40_4K": 18,
+        "SB_MAC16": 2,
+        "SB_DFFSS": 18,
+        "SB_PLL40_PAD": 1,
+        "SB_DFFR": 3
+      },
+      "route_passed": true,
+      "fmax": {
+        "clock": {
+          "achieved": 31.956029891967773,
+          "constraint": 24
+        }
+      },
+      "utilization": {
+        "ICESTORM_DSP": {
+          "available": 8,
+          "used": 2
+        },
+        "ICESTORM_HFOSC": {
+          "available": 1,
+          "used": 0
+        },
+        "ICESTORM_LC": {
+          "available": 5280,
+          "used": 2550
+        },
+        "ICESTORM_LFOSC": {
+          "available": 1,
+          "used": 0
+        },
+        "ICESTORM_PLL": {
+          "available": 1,
+          "used": 1
+        },
+        "ICESTORM_RAM": {
+          "available": 30,
+          "used": 18
+        },
+        "ICESTORM_SPRAM": {
+          "available": 4,
+          "used": 0
+        },
+        "IO_I3C": {
+          "available": 2,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 8
+        },
+        "SB_I2C": {
+          "available": 2,
+          "used": 0
+        },
+        "SB_IO": {
+          "available": 39,
+          "used": 6
+        },
+        "SB_LEDDA_IP": {
+          "available": 1,
+          "used": 0
+        },
+        "SB_RGBA_DRV": {
+          "available": 1,
+          "used": 0
+        },
+        "SB_SPI": {
+          "available": 2,
+          "used": 0
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      },
+      "bitstream_sha256": "39cb3b04cf8c67fcef3b4ef9483317bf9304803b033200f6598817dead609c82"
+    },
+    {
+      "clock_mhz": 24,
+      "lanes": 4,
+      "kernel_cycles": 67,
+      "cells": {
+        "SB_LUT4": 2119,
+        "SB_DFF": 359,
+        "$scopeinfo": 6,
+        "SB_DFFSR": 20,
+        "SB_DFFESR": 1143,
+        "SB_CARRY": 376,
+        "SB_DFFESS": 23,
+        "SB_DFFE": 229,
+        "SB_RAM40_4K": 22,
+        "SB_MAC16": 4,
+        "SB_DFFSS": 18,
+        "SB_PLL40_PAD": 1,
+        "SB_DFFR": 3
+      },
+      "route_passed": true,
+      "fmax": {
+        "clock": {
+          "achieved": 30.46272850036621,
+          "constraint": 24
+        }
+      },
+      "utilization": {
+        "ICESTORM_DSP": {
+          "available": 8,
+          "used": 4
+        },
+        "ICESTORM_HFOSC": {
+          "available": 1,
+          "used": 0
+        },
+        "ICESTORM_LC": {
+          "available": 5280,
+          "used": 2918
+        },
+        "ICESTORM_LFOSC": {
+          "available": 1,
+          "used": 0
+        },
+        "ICESTORM_PLL": {
+          "available": 1,
+          "used": 1
+        },
+        "ICESTORM_RAM": {
+          "available": 30,
+          "used": 22
+        },
+        "ICESTORM_SPRAM": {
+          "available": 4,
+          "used": 0
+        },
+        "IO_I3C": {
+          "available": 2,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 8
+        },
+        "SB_I2C": {
+          "available": 2,
+          "used": 0
+        },
+        "SB_IO": {
+          "available": 39,
+          "used": 6
+        },
+        "SB_LEDDA_IP": {
+          "available": 1,
+          "used": 0
+        },
+        "SB_RGBA_DRV": {
+          "available": 1,
+          "used": 0
+        },
+        "SB_SPI": {
+          "available": 2,
+          "used": 0
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      },
+      "bitstream_sha256": "3745800525996360a684661117964a6eccd811db3e83fe06987d2ba9e9f29675"
+    },
+    {
+      "clock_mhz": 24,
+      "lanes": 8,
+      "kernel_cycles": 35,
+      "cells": {
+        "SB_LUT4": 3041,
+        "$scopeinfo": 6,
+        "SB_DFFSR": 20,
+        "SB_DFFESR": 1271,
+        "SB_CARRY": 498,
+        "SB_DFF": 430,
+        "SB_DFFESS": 23,
+        "SB_DFFE": 229,
+        "SB_RAM40_4K": 30,
+        "SB_MAC16": 8,
+        "SB_DFFSS": 18,
+        "SB_PLL40_PAD": 1,
+        "SB_DFFR": 3
+      },
+      "route_passed": true,
+      "fmax": {
+        "clock": {
+          "achieved": 33.68251037597656,
+          "constraint": 24
+        }
+      },
+      "utilization": {
+        "ICESTORM_DSP": {
+          "available": 8,
+          "used": 8
+        },
+        "ICESTORM_HFOSC": {
+          "available": 1,
+          "used": 0
+        },
+        "ICESTORM_LC": {
+          "available": 5280,
+          "used": 3838
+        },
+        "ICESTORM_LFOSC": {
+          "available": 1,
+          "used": 0
+        },
+        "ICESTORM_PLL": {
+          "available": 1,
+          "used": 1
+        },
+        "ICESTORM_RAM": {
+          "available": 30,
+          "used": 30
+        },
+        "ICESTORM_SPRAM": {
+          "available": 4,
+          "used": 0
+        },
+        "IO_I3C": {
+          "available": 2,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 8
+        },
+        "SB_I2C": {
+          "available": 2,
+          "used": 0
+        },
+        "SB_IO": {
+          "available": 39,
+          "used": 6
+        },
+        "SB_LEDDA_IP": {
+          "available": 1,
+          "used": 0
+        },
+        "SB_RGBA_DRV": {
+          "available": 1,
+          "used": 0
+        },
+        "SB_SPI": {
+          "available": 2,
+          "used": 0
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      },
+      "bitstream_sha256": "df8aecb3022474eee75517e7e3bf7b52c9ec11a0b12aca55aba7fd949206f496"
+    },
+    {
+      "clock_mhz": 30,
+      "lanes": 8,
+      "kernel_cycles": 35,
+      "cells": {
+        "SB_LUT4": 3039,
+        "$scopeinfo": 6,
+        "SB_DFFSR": 20,
+        "SB_CARRY": 498,
+        "SB_DFFESR": 1271,
+        "SB_DFF": 430,
+        "SB_DFFESS": 23,
+        "SB_DFFE": 229,
+        "SB_RAM40_4K": 30,
+        "SB_MAC16": 8,
+        "SB_DFFSS": 18,
+        "SB_PLL40_PAD": 1,
+        "SB_DFFR": 3
+      },
+      "route_passed": true,
+      "fmax": {
+        "clock": {
+          "achieved": 31.218780517578125,
+          "constraint": 30
+        }
+      },
+      "utilization": {
+        "ICESTORM_DSP": {
+          "available": 8,
+          "used": 8
+        },
+        "ICESTORM_HFOSC": {
+          "available": 1,
+          "used": 0
+        },
+        "ICESTORM_LC": {
+          "available": 5280,
+          "used": 3835
+        },
+        "ICESTORM_LFOSC": {
+          "available": 1,
+          "used": 0
+        },
+        "ICESTORM_PLL": {
+          "available": 1,
+          "used": 1
+        },
+        "ICESTORM_RAM": {
+          "available": 30,
+          "used": 30
+        },
+        "ICESTORM_SPRAM": {
+          "available": 4,
+          "used": 0
+        },
+        "IO_I3C": {
+          "available": 2,
+          "used": 0
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 8
+        },
+        "SB_I2C": {
+          "available": 2,
+          "used": 0
+        },
+        "SB_IO": {
+          "available": 39,
+          "used": 6
+        },
+        "SB_LEDDA_IP": {
+          "available": 1,
+          "used": 0
+        },
+        "SB_RGBA_DRV": {
+          "available": 1,
+          "used": 0
+        },
+        "SB_SPI": {
+          "available": 2,
+          "used": 0
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      },
+      "bitstream_sha256": "45aab881acc620686998610f369158304f08359c094c57d3c7a75b0f0c3baa6c"
+    },
+    {
+      "clock_mhz": 36,
+      "lanes": 8,
+      "kernel_cycles": 35,
+      "cells": {
+        "SB_LUT4": 3020,
+        "$scopeinfo": 6,
+        "SB_DFFSR": 20,
+        "SB_CARRY": 498,
+        "SB_DFFESR": 1272,
+        "SB_DFF": 430,
+        "SB_DFFESS": 22,
+        "SB_DFFE": 229,
+        "SB_RAM40_4K": 30,
+        "SB_MAC16": 8,
+        "SB_DFFSS": 18,
+        "SB_PLL40_PAD": 1,
+        "SB_DFFR": 3
+      },
+      "route_passed": false
+    }
+  ],
+  "hardware_programmed": false,
+  "selected": {
+    "lanes": 8,
+    "clock_mhz": 30,
+    "basis": "highest timing-passing modeled resident kernel/dispatcher throughput among tested variants, not hardware measurement"
+  },
+  "nextpnr": "\"nextpnr-ice40\" -- Next Generation Place and Route (Version )"
+}

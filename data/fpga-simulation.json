@@ -1,0 +1,83 @@
+{
+  "board": "Alchitry Cu V2",
+  "provenance": "RTL simulation",
+  "hardware_status": "Awaiting board connection",
+  "results": [
+    {
+      "command": "C",
+      "cycles": 4096,
+      "clock_hz": 25000000,
+      "device_seconds": 0.00016384,
+      "work_units": 16384,
+      "unit": "integer updates",
+      "units_per_second": 100000000.0,
+      "result_checksum": 4,
+      "correct": true,
+      "framebuffer_hex": null,
+      "energy_j": null,
+      "average_power_w": null,
+      "performance_per_watt": null
+    },
+    {
+      "command": "M",
+      "cycles": 2049,
+      "clock_hz": 25000000,
+      "device_seconds": 8.196e-05,
+      "work_units": 8192,
+      "unit": "logical BRAM bytes",
+      "units_per_second": 99951195.70522207,
+      "result_checksum": 2506620416,
+      "correct": true,
+      "framebuffer_hex": null,
+      "energy_j": null,
+      "average_power_w": null,
+      "performance_per_watt": null
+    },
+    {
+      "command": "R",
+      "cycles": 4096,
+      "clock_hz": 25000000,
+      "device_seconds": 0.00016384,
+      "work_units": 4096,
+      "unit": "pixel tests",
+      "units_per_second": 25000000.0,
+      "result_checksum": 1105,
+      "correct": true,
+      "framebuffer_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000007e00000000000000fe1f000000000000feff070000000000fcffff0100000000fcffff7f00000000fcffffff1f000000f8ffffffff070000f8ffffffffff0100f8ffffffffff0000f0ffffffff7f0000f0ffffffff3f0000f0ffffffff1f0000e0ffffffff1f0000e0ffffffff0f0000e0ffffffff070000c0ffffffff030000c0ffffffff010000c0ffffffff01000080ffffffff00000080ffffff7f00000080ffffff3f00000000ffffff1f00000000ffffff1f00000000ffffff0f00000000feffff0700000000feffff0300000000feffff0100000000fcffff0100000000fcffff0000000000fcff7f0000000000f8ff3f0000000000f8ff1f0000000000f8ff1f0000000000f0ff0f0000000000f0ff070000000000f0ff030000000000e0ff010000000000e0ff010000000000e0ff000000000000c07f000000000000c03f000000000000c01f000000000000801f000000000000800f0000000000008007000000000000000300000000000000010000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "energy_j": null,
+      "average_power_w": null,
+      "performance_per_watt": null
+    }
+  ],
+  "build": {
+    "clock_hz": 25000000,
+    "timing_fmax_mhz": 74.28868103027344,
+    "utilization": {
+      "ICESTORM_LC": {
+        "available": 7680,
+        "used": 1348
+      },
+      "ICESTORM_PLL": {
+        "available": 2,
+        "used": 1
+      },
+      "ICESTORM_RAM": {
+        "available": 32,
+        "used": 9
+      },
+      "SB_GB": {
+        "available": 8,
+        "used": 7
+      },
+      "SB_IO": {
+        "available": 95,
+        "used": 12
+      },
+      "SB_WARMBOOT": {
+        "available": 1,
+        "used": 0
+      }
+    },
+    "bitstream_sha256": "90379823e8a91f3d1b16be2df6919bbf8f75ca0a25e5c0a1a76ab9b31eef2b1f"
+  }
+}

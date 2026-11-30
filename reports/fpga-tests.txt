@@ -1,0 +1,16 @@
+PASS controller workload packets and reset
+tests/system_tb.v:23: $finish called at 169640000 (1ps)
+PASS UART loopback
+tests/uart_tb.v:14: $finish called at 3760000 (1ps)
+test_corruption (test_host.HostTests.test_corruption) ... ok
+test_energy (test_host.HostTests.test_energy) ... ok
+test_invalid_energy (test_host.HostTests.test_invalid_energy) ... ok
+test_reset (test_host.HostTests.test_reset) ... ok
+test_rtl_packets (test_host.HostTests.test_rtl_packets) ... ok
+test_truncated (test_host.HostTests.test_truncated) ... ok
+test_unknown (test_host.HostTests.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK

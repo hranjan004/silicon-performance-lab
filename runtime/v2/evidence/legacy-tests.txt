@@ -1,0 +1,23 @@
+./build/runtime-tests
+PASS: capacity, fault cancellation, recovery, timeout, 800 concurrent submissions, shutdown
+python3 tests/serial_test.py
+test_actual_rtl_replies_through_cpp_serial_runtime (__main__.SerialTests) ... ok
+test_cli_requires_explicit_backend_and_valid_bounds (__main__.SerialTests) ... ok
+test_failures_poison_queue_without_retries (__main__.SerialTests) ... ok
+test_fragmented_wire_and_fifo (__main__.SerialTests) ... ok
+test_simulation_provenance (__main__.SerialTests) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.003s
+
+OK
+PASS FIFO depth=2 20000 random cycles reads=7443 writes=7463 simultaneous=2461 overflow=2478 underflow=2594
+rtl/tests/fifo_tb.v:55: $finish called at 200146000 (1ps)
+PASS FIFO depth=4 20000 random cycles reads=8697 writes=8736 simultaneous=3707 overflow=1207 underflow=1344
+rtl/tests/fifo_tb.v:55: $finish called at 200206000 (1ps)
+PASS FIFO depth=16 20000 random cycles reads=9559 writes=9725 simultaneous=4620 overflow=230 underflow=506
+rtl/tests/fifo_tb.v:55: $finish called at 200566000 (1ps)
+PASS FIFO depth=256 20000 random cycles reads=9827 writes=10193 simultaneous=4740 overflow=2 underflow=718
+rtl/tests/fifo_tb.v:55: $finish called at 207766000 (1ps)
+PASS queued accelerator: ROM 256 entries, C/M/R golden outputs, full queues, invalid descriptors, watchdog recovery, reset cancellation
+rtl/tests/queue_tb.v:73: $finish called at 412910000 (1ps)

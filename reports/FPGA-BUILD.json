@@ -1,0 +1,19 @@
+{
+  "target": "Alchitry Cu V2 / iCE40HX8K-CB132",
+  "configured_clock_hz": 25000000,
+  "hardware_test": "not connected",
+  "source_sha256": {
+    "rtl/controller.v": "c43650c67f60adc3fd98e08a7de1c4d750a6e47d5c213f17bc79809c21040bbc",
+    "rtl/top.v": "cfb5b9282c9e52b30d8cc608d993bde7e6dfa73dde8f9f691d1a83c3a666176b",
+    "rtl/core.v": "132d3070f2d458003a0d6bf13bfaa22139fdbac987692f3e5a74927f58d13783",
+    "rtl/uart.v": "05e8dea300356e2aae47c70f8606d2e47b4e4cfab20d7ac585f7fdd475a1dc13",
+    "cu-v2.pcf": "17c1a8ccd03fa2e6f073ee6247160a96957ca3e836687dff87e36b7a7a918a59"
+  },
+  "binary_sha256": "90379823e8a91f3d1b16be2df6919bbf8f75ca0a25e5c0a1a76ab9b31eef2b1f",
+  "yosys": "Yosys 0.55 (git sha1 60f126cd00c94892782470192d6c9f7abebe7c05, clang++ 17.0.0 -fPIC -O3)",
+  "tests": {
+    "python": 7,
+    "rtl_testbenches": 2,
+    "dashboard": 12
+  }
+}

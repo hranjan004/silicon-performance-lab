@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "status": "skipped",
+  "created_utc": "2026-10-24T20:27:59.598618+00:00",
+  "platform": "macOS-15.7.4-arm64-arm-64bit",
+  "python": "3.9.6 (default, Nov 11 2024, 03:15:38) \n[Clang 16.0.0 (clang-1600.0.26.6)]",
+  "configuration": {
+    "build": "gpu-power-performance/gpu_characterization/build",
+    "output": "docs/validation/local-run",
+    "device": 0,
+    "workloads": [
+      "compute",
+      "memory"
+    ],
+    "elements": [
+      16777216
+    ],
+    "blocks": [
+      128,
+      256
+    ],
+    "seconds": 10,
+    "repeats": 3,
+    "interval_ms": 100
+  },
+  "cuda_visible_devices": null,
+  "telemetry_source": "system_nvml",
+  "runs": [],
+  "git_commit": "0f6570218fec8ff36c71ad20e117476883f80eac",
+  "git_dirty": true,
+  "reason": "Build artifacts unavailable; CUDA compiler and NVIDIA GPU required for benchmarks."
+}

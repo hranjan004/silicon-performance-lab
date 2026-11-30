@@ -1,0 +1,7 @@
+{
+  "serial_ports": [],
+  "matching_usb_devices": "No FTDI/iCEBreaker match in system_profiler SPUSBDataType",
+  "hardware_programmed": false,
+  "flash_backup": "Not attempted: no visible board; loaded purpose unavailable",
+  "baseline_files_verified_unchanged": 21
+}

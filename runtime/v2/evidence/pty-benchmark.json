@@ -1,0 +1,50 @@
+[
+  {
+    "backend": "serial_transport_requires_provenance",
+    "jobs": 1000,
+    "depth": 1,
+    "baud": 115200,
+    "upload_ms": 7.39842,
+    "resident_jobs_per_s": 23564.2,
+    "application_ms": 49.8356,
+    "mean_queue_ms": 0.00175871,
+    "mean_service_ms": 0.0384972,
+    "mean_total_ms": 0.0402559,
+    "device_cycles": 35,
+    "device_clock_hz": 24000000,
+    "validated": true,
+    "provenance": "PTY software device; not UART or FPGA performance"
+  },
+  {
+    "backend": "serial_transport_requires_provenance",
+    "jobs": 1000,
+    "depth": 4,
+    "baud": 115200,
+    "upload_ms": 1.80079,
+    "resident_jobs_per_s": 28340.6,
+    "application_ms": 37.0858,
+    "mean_queue_ms": 0.00128395,
+    "mean_service_ms": 0.0899712,
+    "mean_total_ms": 0.0912551,
+    "device_cycles": 35,
+    "device_clock_hz": 24000000,
+    "validated": true,
+    "provenance": "PTY software device; not UART or FPGA performance"
+  },
+  {
+    "backend": "serial_transport_requires_provenance",
+    "jobs": 1000,
+    "depth": 16,
+    "baud": 115200,
+    "upload_ms": 1.2875,
+    "resident_jobs_per_s": 29415.9,
+    "application_ms": 35.2827,
+    "mean_queue_ms": 0.00705684,
+    "mean_service_ms": 0.288293,
+    "mean_total_ms": 0.29535,
+    "device_cycles": 35,
+    "device_clock_hz": 24000000,
+    "validated": true,
+    "provenance": "PTY software device; not UART or FPGA performance"
+  }
+]

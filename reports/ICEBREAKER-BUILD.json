@@ -1,0 +1,85 @@
+{
+  "board": "iCEBreaker V1.1a",
+  "pmod": "12-bit DVI V1.1b",
+  "device": "iCE40UP5K-SG48",
+  "clock_hz": 25125000,
+  "source_sha256": {
+    "rtl/controller.v": "eec31ce500c21d81b5f5be9b8bd3afd70a4752ee557212c9f788ec5df4290cd5",
+    "rtl/core.v": "38857372e7ebc867e837f6f2ea821226c5470577ed97f4551cc103e210541eaa",
+    "rtl/top.v": "afc41615f553f7d180e9e540405dc1245ce8f9e1f251035417c7360cb8d6225b",
+    "rtl/uart.v": "05e8dea300356e2aae47c70f8606d2e47b4e4cfab20d7ac585f7fdd475a1dc13",
+    "rtl/video.v": "72100fbdc5fc8ba396674ccf11f1df2bc4d9bf7c57605b5cf6df48dbeb48fdf6",
+    "icebreaker-v1.1a.pcf": "8e938278742c8900015a0777a06cf76b260dea04cbf174aa303b2b9453397857"
+  },
+  "bitstream_sha256": "a5c962deb0fbc3a28f2e1167b4a592f64c3586eef602cb64d8194858b44ea534",
+  "yosys": "Yosys 0.55 (git sha1 60f126cd00c94892782470192d6c9f7abebe7c05, clang++ 17.0.0 -fPIC -O3)",
+  "timing": {
+    "clock": {
+      "achieved": 29.137529373168945,
+      "constraint": 25.125
+    }
+  },
+  "utilization": {
+    "ICESTORM_DSP": {
+      "available": 8,
+      "used": 0
+    },
+    "ICESTORM_HFOSC": {
+      "available": 1,
+      "used": 0
+    },
+    "ICESTORM_LC": {
+      "available": 5280,
+      "used": 1503
+    },
+    "ICESTORM_LFOSC": {
+      "available": 1,
+      "used": 0
+    },
+    "ICESTORM_PLL": {
+      "available": 1,
+      "used": 1
+    },
+    "ICESTORM_RAM": {
+      "available": 30,
+      "used": 10
+    },
+    "ICESTORM_SPRAM": {
+      "available": 4,
+      "used": 0
+    },
+    "IO_I3C": {
+      "available": 2,
+      "used": 0
+    },
+    "SB_GB": {
+      "available": 8,
+      "used": 7
+    },
+    "SB_I2C": {
+      "available": 2,
+      "used": 0
+    },
+    "SB_IO": {
+      "available": 39,
+      "used": 22
+    },
+    "SB_LEDDA_IP": {
+      "available": 1,
+      "used": 0
+    },
+    "SB_RGBA_DRV": {
+      "available": 1,
+      "used": 0
+    },
+    "SB_SPI": {
+      "available": 2,
+      "used": 0
+    },
+    "SB_WARMBOOT": {
+      "available": 1,
+      "used": 0
+    }
+  },
+  "hardware_validation": "pending; board and monitor not connected"
+}

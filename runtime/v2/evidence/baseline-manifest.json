@@ -1,0 +1,26 @@
+{
+  "git_head": "10e0823e5ef95f9080c780960309143fd40a7e77",
+  "files": {
+    "runtime/Makefile": "4fdd08a634f0734dcaf93f64c9f16286aa7dfdd2adc11b793f0f3099d50fbe17",
+    "runtime/VALIDATION.md": "259787b71c257424ff34b067f6559a403a5a4afa21566f96a0c2144a74aacc2d",
+    "runtime/README.md": "d329e7687f0081d8651c92859d5b9fe142fdb5fbaf94320e39e37c7215455615",
+    "runtime/evidence/queue-synthesis.json": "87ca25d928e75bdf8cee5c1bd9c3bcc82e44935a4dfe2fc076a7ac107b2c3b07",
+    "runtime/evidence/simulation.json": "519c81a58ae21ea98e88e50865b022f6f57de072d589e6a9c00a81936513a0a1",
+    "runtime/include/runtime.hpp": "d20a3ef9e4c7a44dddc69bd618159d37aefccc65f5ff4aed8c160f781732dd2b",
+    "runtime/tests/serial_test.py": "69a6eb0e0fb493b58fbfa343ca377214264d53058a562f21b6e61e499269ab3d",
+    "runtime/tests/runtime_test.cpp": "1de252750f2436bf1ce6458cf69681d280a64d1438352987abcd4d641e846ca5",
+    "runtime/rtl/MEMORY-RULES.md": "8b55b19c89444b9689ff5c9d8eb5bef333874fd03e191bf2a9b98be1891c3e5b",
+    "runtime/rtl/queued_accelerator.v": "26fe32bad3aa6e65ad22c2041ce2062e3904c5ec036a1d124bb8771ff32bf710",
+    "runtime/rtl/synthesize.py": "e0e9de2bdb89a03fd5800568af88433ce60184b53be17a67663d0767a0069ae2",
+    "runtime/rtl/ram_fifo.v": "9b1efe8cb405286f1445bf944f971b09b740924130c2b48df984c66aed5b9197",
+    "runtime/rtl/kernel_rom.v": "cd4c91589cfd9eef2a77986f24d8c8e63a8616c841249529aeafc8a8ccb97a69",
+    "runtime/rtl/test.sh": "b18e27cf82392a0536b094d6d095ef2b43b5f39f068968c21e65513efc1a4c20",
+    "runtime/rtl/tests/queue_tb.v": "a191f774fb9d6ca4f4dd2f2872f6139d1657e8725b51fbec640f208997469700",
+    "runtime/rtl/tests/fifo_tb.v": "eb1a3681cc05369663d58b610ac6ad6060ebebee8649a60a8e6866a2bd925e97",
+    "runtime/src/serial.cpp": "80b1b3a29f9e95971634f2973c0337ca212a93635732f4158776946c66799ca1",
+    "runtime/src/runtime.cpp": "37eae700465fc8f2d1a199ed18ad51a41b6c013c83d69491210738ef35d9b19d",
+    "runtime/src/main.cpp": "220e6fe8838472edbc7977528529c6f0a3ad414a66bab2dfcc708718d94639a2",
+    "README.md": "33d1dcb9d0b1e3841298816781d682a7bcd3b88b61788531941fbfba1185180e",
+    "package.json": "bc7b901554370560b31a720e9d489becc3ad2041c711b7c1ee225fc70023fc14"
+  }
+}

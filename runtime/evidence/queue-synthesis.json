@@ -1,0 +1,35 @@
+{
+  "provenance": "synthesis_and_mapped_simulation",
+  "target": "iCE40UP5K, subsystem only; not placed/routed",
+  "yosys": "Yosys 0.55 (git sha1 60f126cd00c94892782470192d6c9f7abebe7c05, clang++ 17.0.0 -fPIC -O3)",
+  "cells": {
+    "fifo": {
+      "SB_CARRY": 10,
+      "SB_DFF": 37,
+      "SB_DFFE": 33,
+      "SB_DFFESR": 13,
+      "SB_DFFSR": 3,
+      "SB_LUT4": 67,
+      "SB_RAM40_4K": 2
+    },
+    "queue": {
+      "$scopeinfo": 4,
+      "SB_CARRY": 272,
+      "SB_DFF": 227,
+      "SB_DFFE": 167,
+      "SB_DFFESR": 444,
+      "SB_DFFESS": 25,
+      "SB_DFFSR": 5,
+      "SB_LUT4": 1281,
+      "SB_RAM40_4K": 24
+    }
+  },
+  "mapped_fifo_test": "PASS FIFO depth=16 20000 random cycles reads=9559 writes=9725 simultaneous=4620 overflow=230 underflow=506\nrtl/tests/fifo_tb.v:55: $finish called at 200566000 (1ps)",
+  "source_sha256": {
+    "runtime/rtl/queued_accelerator.v": "26fe32bad3aa6e65ad22c2041ce2062e3904c5ec036a1d124bb8771ff32bf710",
+    "runtime/rtl/ram_fifo.v": "9b1efe8cb405286f1445bf944f971b09b740924130c2b48df984c66aed5b9197",
+    "runtime/rtl/kernel_rom.v": "cd4c91589cfd9eef2a77986f24d8c8e63a8616c841249529aeafc8a8ccb97a69",
+    "backends/icebreaker/rtl/core.v": "38857372e7ebc867e837f6f2ea821226c5470577ed97f4551cc103e210541eaa"
+  },
+  "hardware_programmed": false
+}

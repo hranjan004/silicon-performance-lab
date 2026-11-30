@@ -1,0 +1,1254 @@
+{
+  "critical_paths": [
+    {
+      "from": "posedge clock",
+      "path": [
+        {
+          "delay": 1.3899999856948853,
+          "from": {
+            "cell": "control.offset_SB_DFFESR_Q_D_SB_LUT4_O_LC",
+            "loc": [
+              4,
+              14
+            ],
+            "port": "O"
+          },
+          "to": {
+            "cell": "control.offset_SB_DFFESR_Q_D_SB_LUT4_O_LC",
+            "loc": [
+              4,
+              14
+            ],
+            "port": "O"
+          },
+          "type": "clk-to-q"
+        },
+        {
+          "delay": 1.7610000371932983,
+          "from": {
+            "cell": "control.offset_SB_DFFESR_Q_D_SB_LUT4_O_LC",
+            "loc": [
+              4,
+              14
+            ],
+            "port": "O"
+          },
+          "net": "control.offset[9]",
+          "sources": [
+            "rtl/controller.v:6.12-6.18"
+          ],
+          "to": {
+            "cell": "control.engine.frame.1.0_RDATA_5_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC",
+            "loc": [
+              3,
+              13
+            ],
+            "port": "I0"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 1.284000039100647,
+          "from": {
+            "cell": "control.engine.frame.1.0_RDATA_5_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC",
+            "loc": [
+              3,
+              13
+            ],
+            "port": "I0"
+          },
+          "to": {
+            "cell": "control.engine.frame.1.0_RDATA_5_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC",
+            "loc": [
+              3,
+              13
+            ],
+            "port": "O"
+          },
+          "type": "logic"
+        },
+        {
+          "delay": 1.7610000371932983,
+          "from": {
+            "cell": "control.engine.frame.1.0_RDATA_5_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC",
+            "loc": [
+              3,
+              13
+            ],
+            "port": "O"
+          },
+          "net": "control.engine.frame.1.0_RDATA_5_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_O_I2[3]",
+          "sources": [
+            "/opt/homebrew/bin/../share/yosys/ice40/cells_map.v:6.21-6.22"
+          ],
+          "to": {
+            "cell": "control.engine.frame.1.0_RDATA_5_SB_LUT4_O_I3_SB_LUT4_O_LC",
+            "loc": [
+              4,
+              12
+            ],
+            "port": "I3"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 0.8740000128746033,
+          "from": {
+            "cell": "control.engine.frame.1.0_RDATA_5_SB_LUT4_O_I3_SB_LUT4_O_LC",
+            "loc": [
+              4,
+              12
+            ],
+            "port": "I3"
+          },
+          "to": {
+            "cell": "control.engine.frame.1.0_RDATA_5_SB_LUT4_O_I3_SB_LUT4_O_LC",
+            "loc": [
+              4,
+              12
+            ],
+            "port": "O"
+          },
+          "type": "logic"
+        },
+        {
+          "delay": 2.9519999027252197,
+          "from": {
+            "cell": "control.engine.frame.1.0_RDATA_5_SB_LUT4_O_I3_SB_LUT4_O_LC",
+            "loc": [
+              4,
+              12
+            ],
+            "port": "O"
+          },
+          "net": "control.engine.frame.1.0_RDATA_5_SB_LUT4_O_I3[2]",
+          "sources": [
+            "/opt/homebrew/bin/../share/yosys/ice40/cells_map.v:6.21-6.22"
+          ],
+          "to": {
+            "cell": "control.engine.frame.1.0_RDATA_5_SB_LUT4_O_I3_SB_LUT4_I3_LC",
+            "loc": [
+              7,
+              9
+            ],
+            "port": "I3"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 0.8740000128746033,
+          "from": {
+            "cell": "control.engine.frame.1.0_RDATA_5_SB_LUT4_O_I3_SB_LUT4_I3_LC",
+            "loc": [
+              7,
+              9
+            ],
+            "port": "I3"
+          },
+          "to": {
+            "cell": "control.engine.frame.1.0_RDATA_5_SB_LUT4_O_I3_SB_LUT4_I3_LC",
+            "loc": [
+              7,
+              9
+            ],
+            "port": "O"
+          },
+          "type": "logic"
+        },
+        {
+          "delay": 2.9519999027252197,
+          "from": {
+            "cell": "control.engine.frame.1.0_RDATA_5_SB_LUT4_O_I3_SB_LUT4_I3_LC",
+            "loc": [
+              7,
+              9
+            ],
+            "port": "O"
+          },
+          "net": "control.offset_SB_DFFESR_Q_8_D_SB_LUT4_O_I2_SB_LUT4_I3_O_SB_LUT4_O_1_I1[3]",
+          "sources": [
+            "/opt/homebrew/bin/../share/yosys/ice40/cells_map.v:6.21-6.22"
+          ],
+          "to": {
+            "cell": "control.engine.frame.1.0_RDATA_3_SB_LUT4_I0_O_SB_LUT4_O_1_I0_SB_LUT4_I2_LC",
+            "loc": [
+              4,
+              10
+            ],
+            "port": "I3"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 0.8740000128746033,
+          "from": {
+            "cell": "control.engine.frame.1.0_RDATA_3_SB_LUT4_I0_O_SB_LUT4_O_1_I0_SB_LUT4_I2_LC",
+            "loc": [
+              4,
+              10
+            ],
+            "port": "I3"
+          },
+          "to": {
+            "cell": "control.engine.frame.1.0_RDATA_3_SB_LUT4_I0_O_SB_LUT4_O_1_I0_SB_LUT4_I2_LC",
+            "loc": [
+              4,
+              10
+            ],
+            "port": "O"
+          },
+          "type": "logic"
+        },
+        {
+          "delay": 1.7610000371932983,
+          "from": {
+            "cell": "control.engine.frame.1.0_RDATA_3_SB_LUT4_I0_O_SB_LUT4_O_1_I0_SB_LUT4_I2_LC",
+            "loc": [
+              4,
+              10
+            ],
+            "port": "O"
+          },
+          "net": "control.engine.frame.1.0_RDATA_1_SB_LUT4_I0_O_SB_LUT4_O_2_I1_SB_LUT4_O_1_I0[3]",
+          "sources": [
+            "/opt/homebrew/bin/../share/yosys/ice40/cells_map.v:6.21-6.22"
+          ],
+          "to": {
+            "cell": "control.engine.frame.1.0_RDATA_1_SB_LUT4_I0_O_SB_LUT4_O_2_I1_SB_LUT4_O_1_LC",
+            "loc": [
+              4,
+              10
+            ],
+            "port": "I3"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 0.8740000128746033,
+          "from": {
+            "cell": "control.engine.frame.1.0_RDATA_1_SB_LUT4_I0_O_SB_LUT4_O_2_I1_SB_LUT4_O_1_LC",
+            "loc": [
+              4,
+              10
+            ],
+            "port": "I3"
+          },
+          "to": {
+            "cell": "control.engine.frame.1.0_RDATA_1_SB_LUT4_I0_O_SB_LUT4_O_2_I1_SB_LUT4_O_1_LC",
+            "loc": [
+              4,
+              10
+            ],
+            "port": "O"
+          },
+          "type": "logic"
+        },
+        {
+          "delay": 1.7610000371932983,
+          "from": {
+            "cell": "control.engine.frame.1.0_RDATA_1_SB_LUT4_I0_O_SB_LUT4_O_2_I1_SB_LUT4_O_1_LC",
+            "loc": [
+              4,
+              10
+            ],
+            "port": "O"
+          },
+          "net": "control.engine.frame.1.0_RDATA_1_SB_LUT4_I0_O_SB_LUT4_O_2_I1[2]",
+          "sources": [
+            "/opt/homebrew/bin/../share/yosys/ice40/cells_map.v:6.21-6.22"
+          ],
+          "to": {
+            "cell": "control.engine.frame.1.0_RDATA_1_SB_LUT4_I0_O_SB_LUT4_O_2_LC",
+            "loc": [
+              4,
+              10
+            ],
+            "port": "I2"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 1.2050000429153442,
+          "from": {
+            "cell": "control.engine.frame.1.0_RDATA_1_SB_LUT4_I0_O_SB_LUT4_O_2_LC",
+            "loc": [
+              4,
+              10
+            ],
+            "port": "I2"
+          },
+          "to": {
+            "cell": "control.engine.frame.1.0_RDATA_1_SB_LUT4_I0_O_SB_LUT4_O_2_LC",
+            "loc": [
+              4,
+              10
+            ],
+            "port": "O"
+          },
+          "type": "logic"
+        },
+        {
+          "delay": 1.7610000371932983,
+          "from": {
+            "cell": "control.engine.frame.1.0_RDATA_1_SB_LUT4_I0_O_SB_LUT4_O_2_LC",
+            "loc": [
+              4,
+              10
+            ],
+            "port": "O"
+          },
+          "net": "control.engine.frame.1.0_RDATA_1_SB_LUT4_I0_O[3]",
+          "sources": [
+            "/opt/homebrew/bin/../share/yosys/ice40/cells_map.v:6.21-6.22"
+          ],
+          "to": {
+            "cell": "control.tx_data_SB_DFFE_Q_4_D_SB_LUT4_O_I3_SB_LUT4_O_LC",
+            "loc": [
+              4,
+              11
+            ],
+            "port": "I3"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 0.8740000128746033,
+          "from": {
+            "cell": "control.tx_data_SB_DFFE_Q_4_D_SB_LUT4_O_I3_SB_LUT4_O_LC",
+            "loc": [
+              4,
+              11
+            ],
+            "port": "I3"
+          },
+          "to": {
+            "cell": "control.tx_data_SB_DFFE_Q_4_D_SB_LUT4_O_I3_SB_LUT4_O_LC",
+            "loc": [
+              4,
+              11
+            ],
+            "port": "O"
+          },
+          "type": "logic"
+        },
+        {
+          "delay": 2.9519999027252197,
+          "from": {
+            "cell": "control.tx_data_SB_DFFE_Q_4_D_SB_LUT4_O_I3_SB_LUT4_O_LC",
+            "loc": [
+              4,
+              11
+            ],
+            "port": "O"
+          },
+          "net": "control.tx_data_SB_DFFE_Q_4_D_SB_LUT4_O_I3[2]",
+          "sources": [
+            "/opt/homebrew/bin/../share/yosys/ice40/cells_map.v:6.21-6.22"
+          ],
+          "to": {
+            "cell": "control.tx_data_SB_DFFE_Q_4_D_SB_LUT4_O_LC",
+            "loc": [
+              4,
+              15
+            ],
+            "port": "I3"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 0.8740000128746033,
+          "from": {
+            "cell": "control.tx_data_SB_DFFE_Q_4_D_SB_LUT4_O_LC",
+            "loc": [
+              4,
+              15
+            ],
+            "port": "I3"
+          },
+          "to": {
+            "cell": "control.tx_data_SB_DFFE_Q_4_D_SB_LUT4_O_LC",
+            "loc": [
+              4,
+              15
+            ],
+            "port": "O"
+          },
+          "type": "logic"
+        },
+        {
+          "delay": 1.7610000371932983,
+          "from": {
+            "cell": "control.tx_data_SB_DFFE_Q_4_D_SB_LUT4_O_LC",
+            "loc": [
+              4,
+              15
+            ],
+            "port": "O"
+          },
+          "net": "control.tx_data_SB_DFFE_Q_4_D[1]",
+          "sources": [
+            "rtl/controller.v:34.60-34.69",
+            "/opt/homebrew/bin/../share/yosys/ice40/arith_map.v:62.5-70.4",
+            "/opt/homebrew/bin/../share/yosys/ice40/cells_map.v:6.21-6.22"
+          ],
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_12_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              14
+            ],
+            "port": "I1"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 0.675000011920929,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_12_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              14
+            ],
+            "port": "I1"
+          },
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_12_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              14
+            ],
+            "port": "COUT"
+          },
+          "type": "logic"
+        },
+        {
+          "delay": 0,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_12_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              14
+            ],
+            "port": "COUT"
+          },
+          "net": "control.sum_SB_DFFESR_Q_11_D_SB_LUT4_O_I3",
+          "sources": [
+            "rtl/controller.v:34.60-34.69",
+            "/opt/homebrew/bin/../share/yosys/ice40/arith_map.v:62.5-70.4",
+            "/opt/homebrew/bin/../share/yosys/ice40/cells_map.v:6.21-6.22"
+          ],
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_11_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              14
+            ],
+            "port": "CIN"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 0.27799999713897705,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_11_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              14
+            ],
+            "port": "CIN"
+          },
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_11_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              14
+            ],
+            "port": "COUT"
+          },
+          "type": "logic"
+        },
+        {
+          "delay": 0,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_11_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              14
+            ],
+            "port": "COUT"
+          },
+          "net": "control.sum_SB_DFFESR_Q_10_D_SB_LUT4_O_I3",
+          "sources": [
+            "rtl/controller.v:34.60-34.69",
+            "/opt/homebrew/bin/../share/yosys/ice40/arith_map.v:62.5-70.4",
+            "/opt/homebrew/bin/../share/yosys/ice40/cells_map.v:6.21-6.22"
+          ],
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_10_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              14
+            ],
+            "port": "CIN"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 0.27799999713897705,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_10_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              14
+            ],
+            "port": "CIN"
+          },
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_10_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              14
+            ],
+            "port": "COUT"
+          },
+          "type": "logic"
+        },
+        {
+          "delay": 0,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_10_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              14
+            ],
+            "port": "COUT"
+          },
+          "net": "control.sum_SB_DFFESR_Q_9_D_SB_LUT4_O_I3",
+          "sources": [
+            "rtl/controller.v:34.60-34.69",
+            "/opt/homebrew/bin/../share/yosys/ice40/arith_map.v:62.5-70.4",
+            "/opt/homebrew/bin/../share/yosys/ice40/cells_map.v:6.21-6.22"
+          ],
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_9_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              14
+            ],
+            "port": "CIN"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 0.27799999713897705,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_9_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              14
+            ],
+            "port": "CIN"
+          },
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_9_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              14
+            ],
+            "port": "COUT"
+          },
+          "type": "logic"
+        },
+        {
+          "delay": 0,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_9_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              14
+            ],
+            "port": "COUT"
+          },
+          "net": "control.sum_SB_DFFESR_Q_8_D_SB_LUT4_O_I3",
+          "sources": [
+            "rtl/controller.v:34.60-34.69",
+            "/opt/homebrew/bin/../share/yosys/ice40/arith_map.v:62.5-70.4",
+            "/opt/homebrew/bin/../share/yosys/ice40/cells_map.v:6.21-6.22"
+          ],
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_8_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              14
+            ],
+            "port": "CIN"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 0.27799999713897705,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_8_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              14
+            ],
+            "port": "CIN"
+          },
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_8_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              14
+            ],
+            "port": "COUT"
+          },
+          "type": "logic"
+        },
+        {
+          "delay": 0.5559999942779541,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_8_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              14
+            ],
+            "port": "COUT"
+          },
+          "net": "control.sum_SB_DFFESR_Q_7_D_SB_LUT4_O_I3",
+          "sources": [
+            "rtl/controller.v:34.60-34.69",
+            "/opt/homebrew/bin/../share/yosys/ice40/arith_map.v:62.5-70.4",
+            "/opt/homebrew/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          ],
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_7_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "CIN"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 0.27799999713897705,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_7_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "CIN"
+          },
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_7_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "COUT"
+          },
+          "type": "logic"
+        },
+        {
+          "delay": 0,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_7_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "COUT"
+          },
+          "net": "control.sum_SB_DFFESR_Q_6_D_SB_LUT4_O_I3",
+          "sources": [
+            "rtl/controller.v:34.60-34.69",
+            "/opt/homebrew/bin/../share/yosys/ice40/arith_map.v:62.5-70.4",
+            "/opt/homebrew/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          ],
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_6_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "CIN"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 0.27799999713897705,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_6_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "CIN"
+          },
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_6_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "COUT"
+          },
+          "type": "logic"
+        },
+        {
+          "delay": 0,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_6_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "COUT"
+          },
+          "net": "control.sum_SB_DFFESR_Q_5_D_SB_LUT4_O_I3",
+          "sources": [
+            "rtl/controller.v:34.60-34.69",
+            "/opt/homebrew/bin/../share/yosys/ice40/arith_map.v:62.5-70.4",
+            "/opt/homebrew/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          ],
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_5_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "CIN"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 0.27799999713897705,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_5_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "CIN"
+          },
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_5_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "COUT"
+          },
+          "type": "logic"
+        },
+        {
+          "delay": 0,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_5_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "COUT"
+          },
+          "net": "control.sum_SB_DFFESR_Q_4_D_SB_LUT4_O_I3",
+          "sources": [
+            "rtl/controller.v:34.60-34.69",
+            "/opt/homebrew/bin/../share/yosys/ice40/arith_map.v:62.5-70.4",
+            "/opt/homebrew/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          ],
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_4_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "CIN"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 0.27799999713897705,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_4_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "CIN"
+          },
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_4_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "COUT"
+          },
+          "type": "logic"
+        },
+        {
+          "delay": 0,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_4_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "COUT"
+          },
+          "net": "control.sum_SB_DFFESR_Q_3_D_SB_LUT4_O_I3",
+          "sources": [
+            "rtl/controller.v:34.60-34.69",
+            "/opt/homebrew/bin/../share/yosys/ice40/arith_map.v:62.5-70.4",
+            "/opt/homebrew/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          ],
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_3_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "CIN"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 0.27799999713897705,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_3_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "CIN"
+          },
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_3_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "COUT"
+          },
+          "type": "logic"
+        },
+        {
+          "delay": 0,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_3_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "COUT"
+          },
+          "net": "control.sum_SB_DFFESR_Q_2_D_SB_LUT4_O_I3",
+          "sources": [
+            "rtl/controller.v:34.60-34.69",
+            "/opt/homebrew/bin/../share/yosys/ice40/arith_map.v:62.5-70.4",
+            "/opt/homebrew/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          ],
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_2_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "CIN"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 0.27799999713897705,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_2_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "CIN"
+          },
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_2_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "COUT"
+          },
+          "type": "logic"
+        },
+        {
+          "delay": 0,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_2_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "COUT"
+          },
+          "net": "control.sum_SB_DFFESR_Q_1_D_SB_LUT4_O_I3",
+          "sources": [
+            "rtl/controller.v:34.60-34.69",
+            "/opt/homebrew/bin/../share/yosys/ice40/arith_map.v:62.5-70.4",
+            "/opt/homebrew/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          ],
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_1_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "CIN"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 0.27799999713897705,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_1_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "CIN"
+          },
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_1_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "COUT"
+          },
+          "type": "logic"
+        },
+        {
+          "delay": 0.6620000004768372,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_1_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "COUT"
+          },
+          "net": "control.sum_SB_DFFESR_Q_D_SB_LUT4_O_I3",
+          "sources": [
+            "rtl/controller.v:34.60-34.69",
+            "/opt/homebrew/bin/../share/yosys/ice40/arith_map.v:62.5-70.4",
+            "/opt/homebrew/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11"
+          ],
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "I3"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 0.8240000009536743,
+          "from": {
+            "cell": "control.sum_SB_DFFESR_Q_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "I3"
+          },
+          "to": {
+            "cell": "control.sum_SB_DFFESR_Q_D_SB_LUT4_O_LC",
+            "loc": [
+              5,
+              15
+            ],
+            "port": "I3"
+          },
+          "type": "setup"
+        }
+      ],
+      "to": "posedge clock"
+    },
+    {
+      "from": "<async>",
+      "path": [
+        {
+          "delay": 0,
+          "from": {
+            "cell": "rst_n$sb_io",
+            "loc": [
+              16,
+              0
+            ],
+            "port": "D_IN_0"
+          },
+          "to": {
+            "cell": "rst_n$sb_io",
+            "loc": [
+              16,
+              0
+            ],
+            "port": "D_IN_0"
+          },
+          "type": "source"
+        },
+        {
+          "delay": 8.031000137329102,
+          "from": {
+            "cell": "rst_n$sb_io",
+            "loc": [
+              16,
+              0
+            ],
+            "port": "D_IN_0"
+          },
+          "net": "rst_n$SB_IO_IN",
+          "sources": [
+            "rtl/top.v:1.28-1.33"
+          ],
+          "to": {
+            "cell": "rst_n_SB_LUT4_I3_LC",
+            "loc": [
+              10,
+              30
+            ],
+            "port": "I3"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 0.8740000128746033,
+          "from": {
+            "cell": "rst_n_SB_LUT4_I3_LC",
+            "loc": [
+              10,
+              30
+            ],
+            "port": "I3"
+          },
+          "to": {
+            "cell": "rst_n_SB_LUT4_I3_LC",
+            "loc": [
+              10,
+              30
+            ],
+            "port": "O"
+          },
+          "type": "logic"
+        },
+        {
+          "delay": 3.36299991607666,
+          "from": {
+            "cell": "rst_n_SB_LUT4_I3_LC",
+            "loc": [
+              10,
+              30
+            ],
+            "port": "O"
+          },
+          "net": "rst_n_SB_LUT4_I3_O",
+          "sources": [],
+          "to": {
+            "cell": "ready_SB_DFFR_D_DFFLC",
+            "loc": [
+              1,
+              30
+            ],
+            "port": "SR"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 0.10000000149011612,
+          "from": {
+            "cell": "ready_SB_DFFR_D_DFFLC",
+            "loc": [
+              1,
+              30
+            ],
+            "port": "SR"
+          },
+          "to": {
+            "cell": "ready_SB_DFFR_D_DFFLC",
+            "loc": [
+              1,
+              30
+            ],
+            "port": "SR"
+          },
+          "type": "setup"
+        }
+      ],
+      "to": "posedge clock"
+    },
+    {
+      "from": "posedge clock",
+      "path": [
+        {
+          "delay": 1.3899999856948853,
+          "from": {
+            "cell": "control.engine.busy_SB_DFFSR_Q_D_SB_LUT4_O_LC",
+            "loc": [
+              7,
+              12
+            ],
+            "port": "O"
+          },
+          "to": {
+            "cell": "control.engine.busy_SB_DFFSR_Q_D_SB_LUT4_O_LC",
+            "loc": [
+              7,
+              12
+            ],
+            "port": "O"
+          },
+          "type": "clk-to-q"
+        },
+        {
+          "delay": 4.685999870300293,
+          "from": {
+            "cell": "control.engine.busy_SB_DFFSR_Q_D_SB_LUT4_O_LC",
+            "loc": [
+              7,
+              12
+            ],
+            "port": "O"
+          },
+          "net": "busy",
+          "sources": [
+            "/opt/homebrew/bin/../share/yosys/ice40/cells_map.v:6.21-6.22"
+          ],
+          "to": {
+            "cell": "led_r_n_SB_LUT4_O_LC",
+            "loc": [
+              17,
+              4
+            ],
+            "port": "I3"
+          },
+          "type": "routing"
+        },
+        {
+          "delay": 0.8740000128746033,
+          "from": {
+            "cell": "led_r_n_SB_LUT4_O_LC",
+            "loc": [
+              17,
+              4
+            ],
+            "port": "I3"
+          },
+          "to": {
+            "cell": "led_r_n_SB_LUT4_O_LC",
+            "loc": [
+              17,
+              4
+            ],
+            "port": "O"
+          },
+          "type": "logic"
+        },
+        {
+          "delay": 2.4089999198913574,
+          "from": {
+            "cell": "led_r_n_SB_LUT4_O_LC",
+            "loc": [
+              17,
+              4
+            ],
+            "port": "O"
+          },
+          "net": "led_r_n$SB_IO_OUT",
+          "sources": [
+            "rtl/top.v:2.9-2.16"
+          ],
+          "to": {
+            "cell": "led_r_n$sb_io",
+            "loc": [
+              17,
+              0
+            ],
+            "port": "D_OUT_0"
+          },
+          "type": "routing"
+        }
+      ],
+      "to": "<async>"
+    }
+  ],
+  "fmax": {
+    "clock": {
+      "achieved": 29.137529373168945,
+      "constraint": 25.125
+    }
+  },
+  "utilization": {
+    "ICESTORM_DSP": {
+      "available": 8,
+      "used": 0
+    },
+    "ICESTORM_HFOSC": {
+      "available": 1,
+      "used": 0
+    },
+    "ICESTORM_LC": {
+      "available": 5280,
+      "used": 1503
+    },
+    "ICESTORM_LFOSC": {
+      "available": 1,
+      "used": 0
+    },
+    "ICESTORM_PLL": {
+      "available": 1,
+      "used": 1
+    },
+    "ICESTORM_RAM": {
+      "available": 30,
+      "used": 10
+    },
+    "ICESTORM_SPRAM": {
+      "available": 4,
+      "used": 0
+    },
+    "IO_I3C": {
+      "available": 2,
+      "used": 0
+    },
+    "SB_GB": {
+      "available": 8,
+      "used": 7
+    },
+    "SB_I2C": {
+      "available": 2,
+      "used": 0
+    },
+    "SB_IO": {
+      "available": 39,
+      "used": 22
+    },
+    "SB_LEDDA_IP": {
+      "available": 1,
+      "used": 0
+    },
+    "SB_RGBA_DRV": {
+      "available": 1,
+      "used": 0
+    },
+    "SB_SPI": {
+      "available": 2,
+      "used": 0
+    },
+    "SB_WARMBOOT": {
+      "available": 1,
+      "used": 0
+    }
+  }
+}

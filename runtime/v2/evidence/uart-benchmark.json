@@ -1,0 +1,35 @@
+[
+  {
+    "depth": 1,
+    "upload_cycles": 3461376,
+    "resident_cycles": 1735424,
+    "jobs": 128,
+    "clock_hz": 24000000,
+    "baud": 1000000,
+    "provenance": "Pin-level UART RTL simulation; no USB/OS latency or physical board",
+    "resident_jobs_per_s": 1770.1725918277032,
+    "upload_ms": 144.224
+  },
+  {
+    "depth": 16,
+    "upload_cycles": 2074896,
+    "resident_cycles": 1037744,
+    "jobs": 128,
+    "clock_hz": 24000000,
+    "baud": 1000000,
+    "provenance": "Pin-level UART RTL simulation; no USB/OS latency or physical board",
+    "resident_jobs_per_s": 2960.267657534035,
+    "upload_ms": 86.454
+  },
+  {
+    "depth": 16,
+    "upload_cycles": 2589360,
+    "resident_cycles": 1294976,
+    "jobs": 128,
+    "clock_hz": 30000000,
+    "baud": 1000000,
+    "provenance": "Pin-level UART RTL simulation; no USB/OS latency or physical board",
+    "resident_jobs_per_s": 2965.3059207274882,
+    "upload_ms": 86.312
+  }
+]

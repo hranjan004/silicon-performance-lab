@@ -1,0 +1,27 @@
+test_clips_and_interpolates (test_analytics.AnalyticsTests) ... ok
+test_constant_power_units (test_analytics.AnalyticsTests) ... ok
+test_duplicate_time (test_analytics.AnalyticsTests) ... ok
+test_gap (test_analytics.AnalyticsTests) ... ok
+test_invalid_benchmark (test_analytics.AnalyticsTests) ... ok
+test_invalid_values (test_analytics.AnalyticsTests) ... ok
+test_missing_is_not_zero (test_analytics.AnalyticsTests) ... ok
+test_unbracketed (test_analytics.AnalyticsTests) ... ok
+test_bad_args (test_collector.CollectorTests) ... ok
+test_bad_device (test_collector.CollectorTests) ... ok
+test_driver_missing (test_collector.CollectorTests) ... ok
+test_missing_library (test_collector.CollectorTests) ... ok
+test_samples (test_collector.CollectorTests) ... ok
+test_signal_shutdown (test_collector.CollectorTests) ... ok
+test_unexpected_error (test_collector.CollectorTests) ... ok
+test_unsupported_field (test_collector.CollectorTests) ... ok
+test_both_kernels (test_gpu.HardwareTests) ... skipped 'CUDA benchmark not built'
+test_invalid_args (test_runner.RunnerTests) ... ok
+test_missing_binary_records_skip (test_runner.RunnerTests) ... ok
+test_no_overwrite (test_runner.RunnerTests) ... ok
+test_probe_failure_is_not_skip (test_runner.RunnerTests) ... ok
+test_synthetic_end_to_end (test_runner.RunnerTests) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 1.407s
+
+OK (skipped=1)

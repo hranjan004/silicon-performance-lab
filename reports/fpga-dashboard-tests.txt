@@ -1,0 +1,24 @@
+
+> mac-performance-lab@1.0.0 test
+> node --test tests/*.test.js
+
+✔ hardware report excludes machine and personal identifiers (1.041083ms)
+✔ unrecognized Mac is not assigned M4 published specs (0.048292ms)
+✔ all measured policies contain complete raw samples and checked outputs (2.773416ms)
+✔ active project has no Jupyter notebook files (3.138959ms)
+✔ dashboard and saved experiment are served (12.83125ms)
+✔ private and traversal paths are not served (4.547125ms)
+✔ cross-origin benchmark requests are blocked (1.260292ms)
+✔ overlapping runs rejected and completion recorded (13.008209ms)
+✔ benchmark failures are surfaced (11.980208ms)
+✔ model specification, weights and native source match recorded hashes (2.248875ms)
+✔ preserved course files match the original migration checksums (30.923125ms)
+✔ FPGA simulation is labeled and binary download matches build hash (3.572125ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 129.845125

@@ -1,0 +1,12 @@
+UART_METRIC depth=1 upload_cycles=3461376 resident_cycles=1735424 jobs=128 clock_hz=24000000 baud=1000000
+PASS UART pin-level framing upload reference credits
+./runtime/v2/tests/uart_tb.v:40: $finish called at 52103195 (1s)
+
+UART_METRIC depth=16 upload_cycles=2074896 resident_cycles=1037744 jobs=128 clock_hz=24000000 baud=1000000
+PASS UART pin-level framing upload reference credits
+./runtime/v2/tests/uart_tb.v:40: $finish called at 31261595 (1s)
+
+UART_METRIC depth=16 upload_cycles=2589360 resident_cycles=1294976 jobs=128 clock_hz=30000000 baud=1000000
+PASS UART pin-level framing upload reference credits
+./runtime/v2/tests/uart_tb.v:41: $finish called at 39012095 (1s)
+

@@ -1,0 +1,17 @@
+{
+  "backend": "serial_transport_requires_provenance",
+  "jobs": 10000,
+  "depth": 16,
+  "baud": 1000000,
+  "upload_ms": 368.956,
+  "resident_jobs_per_s": 702.266,
+  "application_ms": 14608.6,
+  "mean_queue_ms": 1.78012,
+  "mean_service_ms": 8.20465,
+  "mean_total_ms": 9.98477,
+  "device_cycles": 35,
+  "device_clock_hz": 30000000,
+  "validated": true,
+  "provenance": "physical_icebreaker_v1.1a",
+  "bitstream_sha256": "45aab881acc620686998610f369158304f08359c094c57d3c7a75b0f0c3baa6c"
+}

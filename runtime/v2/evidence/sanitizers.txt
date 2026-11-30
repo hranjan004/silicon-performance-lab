@@ -1,0 +1,10 @@
+/Applications/Xcode.app/Contents/Developer/usr/bin/make -B all CXXFLAGS='-std=c++17 -O1 -g -Wall -Wextra -Wpedantic -Werror -pthread -fsanitize=address,undefined -fno-omit-frame-pointer'
+mkdir -p ../build/v2
+c++ -std=c++17 -O1 -g -Wall -Wextra -Wpedantic -Werror -pthread -fsanitize=address,undefined -fno-omit-frame-pointer runtime.cpp main.cpp -o ../build/v2/spl-v2
+c++ -std=c++17 -O1 -g -Wall -Wextra -Wpedantic -Werror -pthread -fsanitize=address,undefined -fno-omit-frame-pointer runtime.cpp tests/runtime_test.cpp -o ../build/v2/runtime-tests
+python3 tests/transport_test.py
+....
+----------------------------------------------------------------------
+Ran 4 tests in 8.556s
+
+OK

@@ -1,0 +1,39 @@
+{
+  "date": "2026-10-29",
+  "board": "iCEBreaker V1.1a",
+  "target": "iCE40UP5K-SG48",
+  "ftdi_serial": "ib0K3xH8",
+  "uart": "/dev/cu.usbserial-ib0K3xH81",
+  "flash_jedec": "EF4018",
+  "backup_bytes": 16777216,
+  "backup_sha256": "105870dbd7f50f947067775c9eb90c95f43def689baea4ab24a26f9c380effea",
+  "backup_independent_verify": "PASS: iceprog -c, exit 0, VERIFY OK",
+  "program_verify": "PASS: iceprog write/verify, exit 0, VERIFY OK; CDONE high",
+  "programmed_bitstream_sha256": "45aab881acc620686998610f369158304f08359c094c57d3c7a75b0f0c3baa6c",
+  "hardware_programmed": true,
+  "persistent_flash": true,
+  "kernel_clock_hz": 30000000,
+  "uart_baud": 1000000,
+  "recovery": {
+    "provenance": "physical_icebreaker",
+    "rejected_uninitialized_commands": 3,
+    "successful_epoch_recoveries": 3,
+    "independent_result_validated": true,
+    "clock_hz": 30000000
+  },
+  "runtime_binary_sha256": "b5910177f9563ce793cdc5fe03d5b36b5856ec906d8c2a70242e04fcb67d86f1",
+  "limits": [
+    "No power or thermal measurements",
+    "Only roughly 15 seconds sustained run, not long-duration qualification",
+    "Physical throughput below 80% link-ceiling target",
+    "No USB driver latency tuning performed"
+  ],
+  "validated_benchmark_jobs": 12000,
+  "benchmark_files": [
+    "depth1.json",
+    "depth16.json",
+    "sustained-depth16.json"
+  ],
+  "depth1_jobs_per_s": 62.5021,
+  "sustained_depth16_jobs_per_s": 702.266
+}

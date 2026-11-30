@@ -1,0 +1,44 @@
+{
+  "captured_at": "2026-10-24T20:44:00.302Z",
+  "source": "Local system_profiler and pmset; identifiers excluded",
+  "model": "MacBook Pro",
+  "model_identifier": "Mac16,1",
+  "chip": "Apple M4",
+  "cpu_layout": "proc 10:4:6",
+  "memory": "24 GB",
+  "memory_type": "LPDDR5",
+  "memory_vendor": "Hynix",
+  "gpu": "Apple M4",
+  "gpu_cores": 10,
+  "metal_support": "Metal 3 supported",
+  "os": "macOS 15.7.4 (24G517)",
+  "kernel": "Darwin 24.6.0",
+  "firmware": "13822.81.10",
+  "storage": {
+    "model": "APPLE SSD AP0512Z",
+    "type": "ssd",
+    "protocol": "Apple Fabric",
+    "filesystem": "APFS",
+    "apfs_capacity_bytes": 494384795648,
+    "free_bytes": 34243796992,
+    "smart_status": "Verified"
+  },
+  "power_source": "Battery Power",
+  "battery_percent": 59,
+  "published_specs": {
+    "neural_engine_cores": 16,
+    "memory_bandwidth_gb_s": 120,
+    "source": "https://support.apple.com/en-au/121552",
+    "note": "Published specifications for this model; not measured throughput."
+  },
+  "native": {
+    "active_processors": 10,
+    "logical_processors": 10,
+    "metal_device": "Apple M4",
+    "metal3": true,
+    "neural_engine_cores": 16,
+    "physical_memory_bytes": 25769803776,
+    "recommended_gpu_working_set_bytes": 17179885568,
+    "unified_memory": true
+  }
+}

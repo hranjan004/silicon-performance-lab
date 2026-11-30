@@ -1,0 +1,6 @@
+build*/
+results/
+__pycache__/
+!CMakeLists.txt
+!docs/validation/*.txt
+!docs/validation/local-run/manifest.json

@@ -1,0 +1,13 @@
+.DS_Store
+.venv/
+build/
+.swift-cache/
+node_modules/
+data/runs/
+__pycache__/
+*.pyc
+
+# Local pre-programming device backup and verbose programmer transcripts.
+runtime/v2/evidence/hardware-2026-10-29/flash-before*
+runtime/v2/evidence/hardware-2026-10-29/backup-*.log
+runtime/v2/evidence/hardware-2026-10-29/program.log

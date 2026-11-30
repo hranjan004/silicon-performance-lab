@@ -1,0 +1,146 @@
+{
+  "board": "iCEBreaker V1.1a",
+  "provenance": "RTL simulation",
+  "hardware_status": "Awaiting board and monitor connection",
+  "display": {
+    "width": 640,
+    "height": 480,
+    "total_width": 800,
+    "total_height": 525,
+    "pixel_clock_hz": 25125000,
+    "refresh_hz": 59.82142857142857,
+    "color_bits": 12
+  },
+  "results": [
+    {
+      "command": "C",
+      "cycles": 4096,
+      "clock_hz": 25125000,
+      "device_seconds": 0.00016302487562189054,
+      "work_units": 16384,
+      "unit": "integer updates",
+      "units_per_second": 100500000.0,
+      "result_checksum": 4,
+      "correct": true,
+      "framebuffer_hex": null,
+      "energy_j": null,
+      "average_power_w": null,
+      "performance_per_watt": null
+    },
+    {
+      "command": "M",
+      "cycles": 2049,
+      "clock_hz": 25125000,
+      "device_seconds": 8.155223880597015e-05,
+      "work_units": 8192,
+      "unit": "logical BRAM bytes",
+      "units_per_second": 100450951.68374817,
+      "result_checksum": 2506620416,
+      "correct": true,
+      "framebuffer_hex": null,
+      "energy_j": null,
+      "average_power_w": null,
+      "performance_per_watt": null
+    },
+    {
+      "command": "R",
+      "cycles": 4096,
+      "clock_hz": 25125000,
+      "device_seconds": 0.00016302487562189054,
+      "work_units": 4096,
+      "unit": "pixel tests",
+      "units_per_second": 25125000.0,
+      "result_checksum": 1105,
+      "correct": true,
+      "framebuffer_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000007e00000000000000fe1f000000000000feff070000000000fcffff0100000000fcffff7f00000000fcffffff1f000000f8ffffffff070000f8ffffffffff0100f8ffffffffff0000f0ffffffff7f0000f0ffffffff3f0000f0ffffffff1f0000e0ffffffff1f0000e0ffffffff0f0000e0ffffffff070000c0ffffffff030000c0ffffffff010000c0ffffffff01000080ffffffff00000080ffffff7f00000080ffffff3f00000000ffffff1f00000000ffffff1f00000000ffffff0f00000000feffff0700000000feffff0300000000feffff0100000000fcffff0100000000fcffff0000000000fcff7f0000000000f8ff3f0000000000f8ff1f0000000000f8ff1f0000000000f0ff0f0000000000f0ff070000000000f0ff030000000000e0ff010000000000e0ff010000000000e0ff000000000000c07f000000000000c03f000000000000c01f000000000000801f000000000000800f0000000000008007000000000000000300000000000000010000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "energy_j": null,
+      "average_power_w": null,
+      "performance_per_watt": null
+    }
+  ],
+  "build": {
+    "board": "iCEBreaker V1.1a",
+    "pmod": "12-bit DVI V1.1b",
+    "device": "iCE40UP5K-SG48",
+    "clock_hz": 25125000,
+    "source_sha256": {
+      "rtl/controller.v": "eec31ce500c21d81b5f5be9b8bd3afd70a4752ee557212c9f788ec5df4290cd5",
+      "rtl/core.v": "38857372e7ebc867e837f6f2ea821226c5470577ed97f4551cc103e210541eaa",
+      "rtl/top.v": "afc41615f553f7d180e9e540405dc1245ce8f9e1f251035417c7360cb8d6225b",
+      "rtl/uart.v": "05e8dea300356e2aae47c70f8606d2e47b4e4cfab20d7ac585f7fdd475a1dc13",
+      "rtl/video.v": "72100fbdc5fc8ba396674ccf11f1df2bc4d9bf7c57605b5cf6df48dbeb48fdf6",
+      "icebreaker-v1.1a.pcf": "8e938278742c8900015a0777a06cf76b260dea04cbf174aa303b2b9453397857"
+    },
+    "bitstream_sha256": "a5c962deb0fbc3a28f2e1167b4a592f64c3586eef602cb64d8194858b44ea534",
+    "yosys": "Yosys 0.55 (git sha1 60f126cd00c94892782470192d6c9f7abebe7c05, clang++ 17.0.0 -fPIC -O3)",
+    "timing": {
+      "clock": {
+        "achieved": 29.137529373168945,
+        "constraint": 25.125
+      }
+    },
+    "utilization": {
+      "ICESTORM_DSP": {
+        "available": 8,
+        "used": 0
+      },
+      "ICESTORM_HFOSC": {
+        "available": 1,
+        "used": 0
+      },
+      "ICESTORM_LC": {
+        "available": 5280,
+        "used": 1503
+      },
+      "ICESTORM_LFOSC": {
+        "available": 1,
+        "used": 0
+      },
+      "ICESTORM_PLL": {
+        "available": 1,
+        "used": 1
+      },
+      "ICESTORM_RAM": {
+        "available": 30,
+        "used": 10
+      },
+      "ICESTORM_SPRAM": {
+        "available": 4,
+        "used": 0
+      },
+      "IO_I3C": {
+        "available": 2,
+        "used": 0
+      },
+      "SB_GB": {
+        "available": 8,
+        "used": 7
+      },
+      "SB_I2C": {
+        "available": 2,
+        "used": 0
+      },
+      "SB_IO": {
+        "available": 39,
+        "used": 22
+      },
+      "SB_LEDDA_IP": {
+        "available": 1,
+        "used": 0
+      },
+      "SB_RGBA_DRV": {
+        "available": 1,
+        "used": 0
+      },
+      "SB_SPI": {
+        "available": 2,
+        "used": 0
+      },
+      "SB_WARMBOOT": {
+        "available": 1,
+        "used": 0
+      }
+    },
+    "hardware_validation": "pending; board and monitor not connected"
+  }
+}

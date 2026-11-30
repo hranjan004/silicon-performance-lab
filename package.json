@@ -1,0 +1,28 @@
+{
+  "name": "mac-performance-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js",
+    "hardware": "node scripts/hardware.js",
+    "build:native": "sh scripts/build-native.sh",
+    "benchmark": "node scripts/run-benchmark.js",
+    "test:fpga": "sh backends/icebreaker/test.sh",
+    "build:fpga": "sh backends/icebreaker/build.sh",
+    "benchmark:fpga": "python3 backends/icebreaker/host.py",
+    "test:cu": "sh backends/alchitry-cu/test.sh",
+    "build:runtime": "make -C runtime",
+    "test:runtime": "make -C runtime test",
+    "test:runtime:sanitize": "make -C runtime sanitize",
+    "benchmark:runtime": "runtime/build/spl-runtime --simulate",
+    "test:runtime:rtl": "sh runtime/rtl/test.sh",
+    "build:runtime:rtl": "python3 runtime/rtl/synthesize.py",
+    "build:spl2": "make -C runtime/v2",
+    "test:spl2": "make -C runtime/v2 test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

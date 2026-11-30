@@ -1,0 +1,16 @@
+{
+  "backend": "serial_transport_requires_provenance",
+  "jobs": 100,
+  "depth": 16,
+  "baud": 115200,
+  "upload_ms": 3671.97,
+  "resident_jobs_per_s": 50.675,
+  "application_ms": 5645.33,
+  "mean_queue_ms": 58.5941,
+  "mean_service_ms": 182.645,
+  "mean_total_ms": 241.239,
+  "device_cycles": 35,
+  "device_clock_hz": 30000000,
+  "validated": true,
+  "provenance": "C++ POSIX PTY connected interactively to Icarus RTL byte interface; simulation speed only"
+}
